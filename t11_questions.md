@@ -13,8 +13,8 @@ ___
 ```
     |                 | Monday | Wednesday | Friday |
     |-----------------|--------|-----------|--------|
-    | Driver          |        |           |        |
-    | Navigator       |        |           |        |
+    | Driver          |        | Amna      |        |
+    | Navigator       |        | Amna      |        |
     | Quality Control |        |           |        |
 ```
 
@@ -26,7 +26,9 @@ ___
     what each one represents:
 
 ```
-    **Replace This Text With Your Response**
+    gamw.py:
+    NPC.py:
+    player.py:
 ```
 
 2.b. Look more closely at the **t11_game.py** file. There are 8 lines; identify if they are 
