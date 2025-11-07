@@ -26,9 +26,11 @@ ___
     what each one represents:
 
 ```
-    gamw.py:
-    NPC.py:
-    player.py:
+    Class gamw.py:
+    Class NPC.py:
+    Class Good NPC: 
+    Class Bad NPC:
+    Class player.py:
 ```
 
 2.b. Look more closely at the **t11_game.py** file. There are 8 lines; identify if they are 

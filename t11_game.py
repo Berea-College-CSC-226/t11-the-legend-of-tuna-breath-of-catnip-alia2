@@ -17,7 +17,7 @@
 ####################################################################################
 
 import pygame
-from t11_NPC import NPC, Good_NPC, Bad_NPC
+from t11_NPC import NPC, Good_NPC, Bad_NPC,fish
 from t11_player import Player
 
 
@@ -35,6 +35,7 @@ class Game:
         self.tuna = Player(self.size)
         self.tacocat = Good_NPC(self.size)
         self.whiskers = Bad_NPC(self.size)
+        self.fish = fish(self.size)
 
 
     def run(self):
@@ -48,6 +49,11 @@ class Game:
             for event in pygame.event.get():
                 if event.type == pygame.QUIT:
                     self.running = False
+
+            # Check if player touches catnip
+            if pygame.sprite.collide_rect(self.tuna, self.fish):
+                self.tuna.speed += 2  # increase player speed
+                self.fish.respawn(self.size)
 
             # Handle user and game events next
             if pygame.sprite.spritecollide(self.tuna, [self.tacocat], False):
@@ -71,6 +77,8 @@ class Game:
                 self.screen.blit(self.whiskers.surf, self.whiskers.rect)
             pygame.display.update()
             self.clock.tick(24)
+
+
 
         pygame.quit()
 

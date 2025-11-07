@@ -35,6 +35,8 @@ class Player(pygame.sprite.Sprite):
         self.rect.move_ip(self.screen_size[0]//2, self.screen_size[1]//2)
 
 
+
+
     def movement(self, keys):
         """
         Handles up, down, left, right movement events from the user
